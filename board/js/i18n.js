@@ -1,0 +1,1 @@
+const e=window.I18N;if(!e)throw Error(`thiếu i18n.js`);export const{t,tIn,bind,bindPair,onLang,lang,setLang,withUi,flag,mountSwitch,apply}=e;

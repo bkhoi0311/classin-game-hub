@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Thử lấy hình</title>
+<style>*{box-sizing:border-box}html,body{color:#f5f5f7;background:#0b0b0b;height:100%;margin:0;font-family:Segoe UI,Arial,sans-serif}body{--u:clamp(18px, 1.7vw, 34px);font-size:var(--u);overflow:hidden}main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;height:100%;padding:24px;display:grid}.trai{flex-direction:column;gap:16px;min-height:0;display:flex;overflow:auto}.dem{color:#aeaeb2;font-weight:600}h1{margin:0;font-size:1.7em;line-height:1.2}ol{margin:0;padding-left:1.3em;line-height:1.5}.nut{flex-wrap:wrap;gap:14px;display:flex}button{color:#0b0b0b;cursor:pointer;background:#04bc09;border:0;border-radius:999px;min-height:max(64px,2.8em);padding:0 1.2em;font:700 1em Segoe UI,Arial,sans-serif}button.phu{color:#f5f5f7;background:#3a3a3c}button:disabled{opacity:.5}.tin{overflow-wrap:anywhere;min-height:1.4em;font-weight:700;line-height:1.35}.tin.tot{color:#3ddc42}.tin.hong{color:#ff8a84}.phai{flex-direction:column;gap:12px;min-height:0;display:flex}.khung{color:#aeaeb2;text-align:center;border:3px dashed #48484a;border-radius:20px;flex:1;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;min-height:0;padding:8px;display:grid;overflow:hidden}canvas{touch-action:none;cursor:crosshair;max-width:100%;max-height:100%}ul{margin:0;padding:0;line-height:1.5;list-style:none}li b{color:#3ddc42}li b.hong{color:#ff8a84}[hidden]{display:none!important}@media (max-width:700px){main{grid-template-rows:auto minmax(0,1fr);grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main>
+  <section class="trai">
+    <div class="dem" id="dem"></div>
+    <h1 id="ten"></h1>
+    <div id="viec"></div>
+    <div class="nut" id="nut"></div>
+    <div class="tin" id="tin" role="status"></div>
+  </section>
+  <section class="phai">
+    <div class="khung" id="khung"><span id="cho">Hình lấy được sẽ hiện ở đây</span><canvas id="hinh" hidden></canvas></div>
+    <div id="cat"></div>
+  </section>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

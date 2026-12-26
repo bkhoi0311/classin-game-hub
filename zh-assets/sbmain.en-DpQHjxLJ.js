@@ -1,0 +1,1 @@
+var e={"sbm.row.noAnswer":`Row {line}: correct answer unclear (A, B or C)`,"sbm.row.noOption":`Row {line}: missing answer {letter}`,"sbm.row.noPrompt":`Row {line}: missing question`,"sbm.row.noWord":`Row {line}: missing word`};export{e as t};

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi" data-i18n-wait>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#04bc09">
+<title data-i18n="start.docTitle">ClassIn | Hub</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232a4bd7'/%3E%3Cpath d='M7 9h10M7 12h7M7 15h9' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="../i18n/i18n.js"></script>
+<script src="../i18n/start.strings.js"></script>
+<link rel="stylesheet" href="./start.css">
+<link rel="stylesheet" href="./live.css">
+<link rel="stylesheet" href="../shared/holiday.css">
+<script src="./start.js" defer></script>
+<script src="./live.js" defer></script>
+<script src="../zh-start.js" defer></script>
+<script type="module" src="../shared/holiday-boot.js" data-hol-page="start"></script>
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="./classin-logo-green.png" alt="ClassIn" width="480" height="125">
+  <span class="sep"></span>
+  <div class="titles">
+    <img class="hub-logo" src="./art/chu/hub.webp" alt="Hub" draggable="false">
+  </div>
+  <div class="hello"><img class="hello-mascot" src="./mascot/chao.webp" alt="" draggable="false"><h1 data-testid="start-heading" data-i18n="start.heading">Hôm nay lớp mình dùng gì?</h1></div>
+  <span class="pill"><i></i><span data-i18n="common.forClassinX">Dành cho ClassIn X</span></span>
+  <span class="lang-slot" id="lang-slot"></span>
+</header>
+<main class="main">
+  <div class="cards">
+    <a class="part-card" data-part="games" data-testid="part-games" tabindex="1" href="../#/" aria-label="Mở ESL Game Hub" data-i18n-aria="start.games.aria">
+      <span class="part-art live" data-live="esl" aria-hidden="true"><span class="lv-stage">
+        <img class="lv-bg" src="./art/esl/nen.webp" alt="" draggable="false">
+        <span class="lv-clouds"><i class="lv-cloud c1"></i><i class="lv-cloud c2"></i></span>
+        <img class="lv-tree" src="./art/esl/cay-trai.webp" alt="" draggable="false" style="left:13.45%;top:53.06%;width:15.19%;transform-origin:51% 97%"><img class="lv-tree t2" src="./art/esl/cay-phai.webp" alt="" draggable="false" style="left:72.40%;top:49.72%;width:19.01%;transform-origin:48% 98%">
+        <i class="lv-shadow"></i>
+        <span class="lv-hop"><span class="lv-leap">
+          <img class="lv-arm" src="./art/esl/tay-trai.webp" alt="" draggable="false" style="left:18.92%;top:26.74%;width:24.05%;transform-origin:92% 77%"><img class="lv-arm r" src="./art/esl/tay-phai.webp" alt="" draggable="false" style="left:57.12%;top:26.46%;width:23.78%;transform-origin:8% 77%"><img class="lv-body" src="./art/esl/than.webp" alt="" draggable="false" style="left:35.42%;top:36.25%;width:29.08%">
+          <span class="lv-head"><img class="lv-face" src="./art/esl/dau.webp" alt="" draggable="false" style="left:29.60%;top:11.67%;width:40.71%"><img class="lv-blink" src="./art/esl/mat.webp" alt="" draggable="false" style="left:40.80%;top:25.69%;width:18.32%"></span>
+        </span></span>
+      </span></span>
+      <span class="part-text">
+        <span class="part-badge" data-i18n="start.lastUsed" hidden>Dùng lần trước</span>
+        <img class="part-logo not-zh" src="./art/chu/esl.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-zh" src="./art/chu/esl-zh.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.games.name">ESL Game Hub</span>
+        <span class="lesson-chip" data-testid="lesson-chip" hidden>
+          <span class="lesson-meta"><span class="lesson-tag" data-i18n="start.lesson.tag">Đã nạp sẵn bài</span><span class="lesson-counts"><span class="lesson-words" data-testid="lesson-words"></span><span class="lesson-qs" data-testid="lesson-qs"></span></span></span>
+          <b class="lesson-title" data-testid="lesson-title"></b>
+        </span>
+      </span>
+      <span class="part-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a class="part-card" data-part="zh" data-testid="part-zh" tabindex="2" href="../zh.html" aria-label="Mở Chinese Game Hub" data-i18n-aria="start.zh.aria">
+      <span class="part-art" data-live="zh"><img src="./art/chinese.webp" alt="" draggable="false"><canvas class="lv-canvas" aria-hidden="true"></canvas></span>
+      <span class="part-text">
+        <span class="part-badge" data-i18n="start.lastUsed" hidden>Dùng lần trước</span>
+        <img class="part-logo not-zh" src="./art/chu/chinese.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-zh" src="./art/chu/chinese-zh.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.zh.name">Chinese Game Hub</span>
+      </span>
+      <span class="part-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a class="part-card" data-part="board" data-testid="part-board" tabindex="3" href="../board/index.html?from=hub" aria-label="Mở Multi Writer" data-i18n-aria="start.board.aria">
+      <span class="part-art" data-live="board"><img src="./art/multi-writer.webp" alt="" draggable="false"><canvas class="lv-canvas" aria-hidden="true"></canvas></span>
+      <span class="part-text">
+        <span class="part-badge" data-i18n="start.lastUsed" hidden>Dùng lần trước</span>
+        <img class="part-logo not-zh" src="./art/chu/multi-writer.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-zh" src="./art/chu/multi-writer-zh.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.board.name">Multi Writer</span>
+      </span>
+      <span class="part-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    
+    <div class="part-card is-soon" data-part="math" data-testid="part-math" role="group" aria-disabled="true" aria-label="Math Hub – Sắp ra mắt" data-i18n-aria="start.math.ariaSoon">
+      <span class="part-art" data-live="math"><img src="./art/math.webp" alt="" draggable="false"><canvas class="lv-canvas" aria-hidden="true"></canvas></span>
+      <span class="part-text">
+        <span class="part-badge soon-badge" data-testid="math-soon" data-i18n="start.soon">Sắp ra mắt</span>
+        <img class="part-logo not-zh" src="./art/chu/math.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-zh" src="./art/chu/math-zh.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.math.name">Math Hub</span>
+      </span>
+    </div>
+    
+    <div class="part-card is-soon only-vi" data-part="lab" data-testid="part-lab" role="group" aria-disabled="true" aria-label="Science Hub – Sắp ra mắt" data-i18n-aria="start.lab.ariaSoon">
+      <span class="part-art" data-live="lab"><img src="./art/lab.webp" alt="" draggable="false"><canvas class="lv-canvas" aria-hidden="true"></canvas></span>
+      <span class="part-text">
+        <span class="part-badge soon-badge" data-testid="lab-soon" data-i18n="start.soon">Sắp ra mắt</span>
+        <img class="part-logo" src="./art/chu/science.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.lab.name">Science Hub</span>
+      </span>
+    </div>
+    <div class="part-card is-soon" data-part="classlog" data-testid="part-classlog" role="group" aria-disabled="true" aria-label="Sổ tay Lớp học – Sắp ra mắt" data-i18n-aria="start.classlog.ariaSoon">
+      <span class="part-art" data-live="classlog"><img src="./art/so-tay.webp" alt="" draggable="false"><canvas class="lv-canvas" aria-hidden="true"></canvas></span>
+      <span class="part-text">
+        <span class="part-badge soon-badge" data-testid="classlog-soon" data-i18n="start.soon">Sắp ra mắt</span>
+        <img class="part-logo only-vi" src="./art/chu/so-tay-vi.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-en" src="./art/chu/so-tay-en.webp" alt="" loading="lazy" draggable="false"><img class="part-logo only-zh" src="./art/chu/so-tay-zh.webp" alt="" loading="lazy" draggable="false">
+        <span class="part-name" data-i18n="start.classlog.name">Sổ tay Lớp học</span>
+      </span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

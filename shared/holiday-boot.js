@@ -1,0 +1,1 @@
+import{initHoliday as e}from"./holiday.js";const t=document.querySelector(`script[data-hol-page]`);e({page:t&&t.dataset.holPage||`start`});

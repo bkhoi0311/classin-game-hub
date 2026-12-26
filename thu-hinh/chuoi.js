@@ -1,0 +1,1 @@
+export function chuoi(e){let t=Array(e),n=12345;for(let r=0;r<e;r++)n=n*16807%2147483647,t[r]=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`[n&63];return t.join(``)}

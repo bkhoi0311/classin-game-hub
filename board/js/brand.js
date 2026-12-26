@@ -1,0 +1,1 @@
+export const BRAND={logo:!0,wordmark:!0,accent:`#04BC09`,accentHover:`#0EE516`};

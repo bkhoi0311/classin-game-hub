@@ -1,0 +1,1 @@
+var e={"sbm.row.noAnswer":`Dòng {line}: chưa rõ đáp án đúng (A, B hoặc C)`,"sbm.row.noOption":`Dòng {line}: thiếu đáp án {letter}`,"sbm.row.noPrompt":`Dòng {line}: thiếu câu hỏi`,"sbm.row.noWord":`Dòng {line}: thiếu từ`};export{e as default};
